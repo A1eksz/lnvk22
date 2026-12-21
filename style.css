@@ -840,3 +840,412 @@ footer h2 {
   display: block;
   clear: both;
 }
+
+/* =====================================================
+   МОБІЛЬНА ВЕРСІЯ (планшети та телефони)
+   ===================================================== */
+@media (max-width: 768px) {
+
+  img { max-width: 100%; }
+
+  /* ----- Верхнє меню ----- */
+  .navigation {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 12px 16px;
+  }
+  .nav_logo {
+    position: static;
+    scale: none;
+    margin: 0;
+    width: 44px;
+    height: auto;
+  }
+  .nav_item_name {
+    margin: 0;
+    flex: 1;
+    font-size: 18px;
+  }
+  .navigation > div {
+    width: 100%;
+    margin-right: 0;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+  }
+  .nav_item { font-size: 15px; }
+
+  /* ----- Головна: банер ----- */
+  .hero {
+    display: flex;
+    flex-direction: column;
+    background: #161618;
+  }
+  .hero_img {
+    height: 240px;
+    object-fit: cover;
+  }
+  .hero_h1 {
+    position: static;
+    width: auto;
+    margin: 20px 20px 0;
+    font-size: 32px;
+    line-height: 1.25;
+  }
+  .hero_info {
+    position: static;
+    width: auto;
+    padding: 12px 20px 24px;
+  }
+
+  /* ----- Головна: переваги ----- */
+  .why_us_block { margin-top: 50px; }
+  #all_titles_advantage {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    margin: 30px 0;
+  }
+  #title_part1 { margin-left: 20px; }
+  .whyus_h1 {
+    margin-left: 0;
+    margin-top: 0;
+  }
+  #real_title { font-size: 32px; }
+  #title_part2 {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    margin: 0 20px;
+  }
+  #palka {
+    width: 60px;
+    height: 2px;
+  }
+  .whyus_text { max-width: 100%; }
+
+  .all_advantages {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    margin: 40px 0;
+  }
+  .advantages {
+    box-sizing: border-box;
+    width: 90%;
+    max-width: 340px;
+    padding: 20px 16px 0;
+  }
+  .photo_advantage {
+    width: 100%;
+    height: 160px;
+  }
+  .advantage_info { margin: 0 4px 20px; }
+
+  /* ----- Головна: секції ----- */
+  #sections { margin-top: 60px; }
+  .chouse_sec {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 0 20px;
+  }
+  .circles_h1 { margin: 0; }
+  .chouse_circle_btn {
+    margin-right: 0;
+    display: inline-block;
+  }
+  .section {
+    flex-direction: column;
+    align-items: stretch;
+    height: auto;
+    gap: 16px;
+    padding-bottom: 20px;
+  }
+  .photo_section {
+    order: -1;               /* фото завжди зверху */
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  .section_characteristics {
+    margin-left: 0;
+    padding: 0 20px;
+    gap: 16px;
+  }
+  .another_div { flex-wrap: wrap; }
+  .characteristic { margin-top: 0; }
+
+  /* ----- Сторінка секцій ----- */
+  .na_main { margin-left: 20px; }
+  .det_sec { margin: 40px 20px 0; }
+  .p_sec {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .img_sec1 {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  .img_sec1 img {
+    width: 100%;
+    max-width: 320px;
+    height: 220px;
+    object-fit: cover;
+  }
+  .sec_photo_name { text-align: center; }
+
+  /* ----- Про школу ----- */
+  .about_school { margin: 40px 20px 0; }
+  .galery h1 {
+    margin-top: 40px;
+    margin-bottom: 30px;
+  }
+  .galery div {
+    gap: 12px;
+    justify-content: center;
+  }
+  .galery div img {
+    width: 46%;
+    height: auto;
+  }
+  .director_info {
+    flex-direction: column;
+    gap: 24px;
+    margin: 40px 20px;
+  }
+  .director_info img { width: 100%; }
+  .dite p {
+    width: auto;
+    margin-right: 0;
+  }
+
+  /* ----- Новини ----- */
+  .news-horizontal-card {
+    flex-wrap: nowrap;
+    flex-direction: column;
+    margin: 24px 16px;
+    padding: 16px;
+  }
+  .news-card-img {
+    flex: none;
+    width: 100%;
+    height: 220px;
+  }
+  .news-card-body {
+    flex: none;
+    width: 100%;
+  }
+
+  /* ----- Герої: список ----- */
+  #hheroes {
+    margin: 40px 20px 30px;
+    font-size: 30px;
+  }
+  #hrheroes { margin-bottom: 40px; }
+  .all_heroes {
+    gap: 24px 20px;
+    padding: 0 20px;
+  }
+  .heroe { width: calc(50% - 10px); }
+  .heroe h2 { font-size: 16px; }
+  .heroe .years { font-size: 14px; }
+
+  /* ----- Герої: сторінка людини ----- */
+  .hero_page { padding: 30px 20px; }
+  .hero_photo {
+    float: none;
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    margin: 0 auto 24px;
+  }
+  .hero_page h1 { font-size: 28px; }
+
+  /* ----- Футер ----- */
+  .footer { margin-top: 60px; }
+  .footer_info {
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    text-align: center;
+  }
+  .logo_footer { margin-top: 20px; }
+  footer h2 { font-size: 24px; }
+  .last_section { padding: 0 20px; }
+  .last_information {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+}
+
+/* ===== Дрібні телефони ===== */
+@media (max-width: 480px) {
+  .hero_h1 { font-size: 28px; }
+  #real_title { font-size: 28px; }
+  #hheroes { font-size: 26px; }
+  .circles_h1 { font-size: 26px; }
+  .section_h1 { font-size: 22px; }
+  .advantage_h2 { font-size: 22px; }
+  .hero_page h1 { font-size: 24px; }
+  .news-heading { font-size: 19px; }
+  .det2 { margin: 30px auto 0; }
+}
+
+/* Нумерація розділів без HTML */
+main { counter-reset: sec; }
+.det_sec { counter-increment: sec; }
+
+/* Картка розділу */
+.det_sec {
+  box-sizing: border-box;
+  width: calc(100% - 80px);
+  max-width: 1100px;
+  margin: 48px auto 0;
+  padding: 40px;
+  background: #ffffff;
+  border: 1px solid #efe6df;
+  border-radius: 28px;
+  box-shadow: 0 10px 30px rgba(217, 119, 66, 0.08);
+}
+
+/* Заголовок */
+.h1_sec {
+  margin: 0 0 16px;
+  font-size: 32px;
+  line-height: 1.2;
+}
+.h1_sec::before {
+  content: "0" counter(sec);
+  display: block;
+  margin-bottom: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: #D97742;
+}
+.h1_sec::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 4px;
+  margin-top: 14px;
+  border-radius: 4px;
+  background: #D97742;
+}
+
+/* Опис */
+.p_sec {
+  max-width: 75ch;
+  margin: 0 0 8px;
+  text-indent: 0;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #4b5563;
+}
+
+/* Сітка фото */
+.img_sec1 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 28px 24px;
+  margin-top: 32px;
+}
+.sec_photo_name {
+  width: 100%;
+}
+.img_sec1 img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.sec_photo_name p {
+  margin: 14px 0 0;
+  padding: 7px 16px;
+  background: #F6EFEA;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  text-align: center;
+  transition: background 0.3s ease;
+}
+
+.sec_photo_name:hover p {
+  background: #F9BE9D;
+}
+
+/* Кнопка */
+.det2 {
+  gap: 8px;
+  margin-top: 36px;
+  padding: 14px 24px;
+  font-weight: 500;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+.det2:hover {
+  background-color: #c4652f;
+  transform: translateY(-2px);
+}
+
+/* Вступ сторінки (потрібен додатковий блок у HTML, див. нижче) */
+.page_intro {
+  max-width: 1100px;
+  margin: 60px auto 0;
+  padding: 0 40px;
+  box-sizing: border-box;
+  text-align: center;
+}
+.page_intro h1 {
+  margin: 0 0 12px;
+  font-size: 44px;
+}
+.page_intro p {
+  max-width: 560px;
+  margin: 0 auto;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #68686E;
+}
+
+/* Телефон і планшет */
+@media (max-width: 768px) {
+  .det_sec {
+    width: auto;
+    margin: 28px 16px 0;
+    padding: 26px 18px;
+    border-radius: 22px;
+  }
+  .h1_sec { font-size: 24px; }
+  .p_sec { font-size: 16px; }
+  .img_sec1 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px 14px;
+  }
+  .img_sec1 img {
+    max-width: none;
+    height: 130px;
+    border-radius: 16px;
+  }
+  .sec_photo_name p {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+  .det2 {
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center;
+    margin-left: 0;
+  }
+  .page_intro { margin-top: 36px; padding: 0 20px; }
+  .page_intro h1 { font-size: 30px; }
+  .page_intro p { font-size: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .img_sec1 img, .sec_photo_name p, .det2 { transition: none; }
+  .sec_photo_name:hover img, .det2:hover { transform: none; }
+}
